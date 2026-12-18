@@ -4,6 +4,10 @@ import vamosdayShot from "./assets/projects/vamosday-full.jpg";
 import shafisonsShot from "./assets/projects/shafisons-full.jpg";
 import localcableShot from "./assets/projects/localcable-full.jpg";
 import alboraShot from "./assets/projects/albora-full.jpg";
+import zapcruiseShot from "./assets/projects/zapcruise-full.jpg";
+import discountlotsShot from "./assets/projects/discountlots-full.jpg";
+import blockauditShot from "./assets/projects/blockaudit-full.jpg";
+import adventsearchShot from "./assets/projects/adventsearch-full.jpg";
 import certificateImg from "./assets/certs/wordpress-certificate.jpg";
 
 export const profile = {
@@ -59,9 +63,10 @@ export const services = [
   {
     icon: "code",
     title: "Custom Web Apps",
-    text: "Laravel and React/Next.js applications built around how your business actually runs.",
+    text: "Laravel and React/Next.js applications built around how your business actually runs, or an extra pair of hands for your product team.",
     points: [
-      "Dashboards & client portals",
+      "Dashboards, client portals & user roles",
+      "Onboarding forms & automated workflows",
       "Stripe subscriptions & payments",
       "REST APIs & third-party integrations",
       "Deployment on any hosting (cPanel, hPanel, VPS)",
@@ -132,8 +137,8 @@ export const experience = [
   {
     role: "WordPress Developer",
     company: "Dream Warrior Group",
-    meta: "US digital agency · Remote",
-    period: "2026 — Present",
+    meta: "US digital agency",
+    period: "Remote",
     current: true,
     points: [
       "Build, maintain and QA WordPress sites for US arts and performing-arts organizations, many hosted on WP Engine.",
@@ -176,11 +181,51 @@ export const promises = [
 export const otherExperience = {
   title: "Freelance & personal projects",
   description:
-    "Business websites for US small businesses, the Available Traders platform (Laravel, Stripe subscriptions, role-based dashboards), a \"Wanted\" Chrome extension for saving e-commerce products, and an advent-calendar game in JavaScript + Laravel.",
+    "Business websites for US small businesses, the Available Traders platform (Laravel, Stripe subscriptions, role-based dashboards) and a \"Wanted\" Chrome extension for saving e-commerce products.",
 };
 
 // aspectRatio = image height / image width — used to drive the hover-scroll preview.
 export const projects = [
+  {
+    name: "ZapCruise",
+    type: "Cruise Price-Comparison Web App",
+    url: "https://www.zapcruise.com/",
+    description:
+      "Cruise search and price intelligence: filter by line, port, month and cabin, compare prices across booking sites, track recent price drops and sign up for price alerts.",
+    tags: ["Web App", "Search & Filters", "Price Tracking"],
+    image: zapcruiseShot,
+    aspectRatio: 5.263,
+  },
+  {
+    name: "Advent Search",
+    type: "Interactive Web App",
+    url: "https://adventsearch.net/",
+    description:
+      "Interactive advent calendar and treasure hunt: daily windows unlock riddles, scripture and videos, with user registration and setups for families and organizations.",
+    tags: ["Laravel", "JavaScript", "User Accounts"],
+    image: adventsearchShot,
+    aspectRatio: 1.941,
+  },
+  {
+    name: "BlockAudit",
+    type: "Web3 Security Company Website",
+    url: "https://block-audit-three.vercel.app/",
+    description:
+      "Site for a smart-contract audit firm: service pages, a quick audit request form, client testimonials slider, FAQ and newsletter sign-up.",
+    tags: ["Lead Form", "Web3", "Vercel"],
+    image: blockauditShot,
+    aspectRatio: 2.519,
+  },
+  {
+    name: "Discount Lots",
+    type: "Real-Estate Lead-Gen Website",
+    url: "https://discountlots.com/",
+    description:
+      "Land sales site for a US company: multi-step buyer form, state-by-state listings, payment-plan offers, reviews and FAQ built to turn visitors into buyers.",
+    tags: ["Lead Gen", "Real Estate", "US Market"],
+    image: discountlotsShot,
+    aspectRatio: 4.981,
+  },
   {
     name: "VamosDay",
     type: "WordPress Booking Website",
